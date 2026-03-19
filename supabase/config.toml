@@ -1,0 +1,4 @@
+project_id = "miykwynxwlaxycqjltmr"
+
+[functions.screen-resume]
+verify_jwt = false
